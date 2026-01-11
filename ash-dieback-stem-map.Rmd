@@ -10,7 +10,6 @@ output:
     df_print: tibble
 ---
 
-
 ```{r setup, echo=FALSE, message=FALSE,warning=FALSE, error=FALSE}
 library(sf)
 library(RColorBrewer)
@@ -62,8 +61,7 @@ writeRaster(las_tile_chm, filename = "/media/seamus/USB1/Shavington/lead_htop_ra
 plot(las_tile_chm)
 ```
 
-
-## Variable Window Function 
+## Variable Window Function
 
 ```{r, echo=TRUE, eval=FALSE}
 kernel <- matrix(1,3,3)
@@ -95,7 +93,6 @@ window_plowright <- wf_plowright(heights)
 plot(heights, window_plowright, type = "l", ylim = c(0,12), xlab="point elevation (m)", ylab="window diameter (m)", main='Plowright, 2018')
 ```
 
-
 ```{r, echo=FALSE}
 stem_count_sf = sf::st_read("/media/seamus/USB1/Shavington/ttops_1.5mfloor_plowright_sp.shp")
 
@@ -110,4 +107,3 @@ mypalette<-brewer.pal(8,"Greens")
 plot(st_geometry(stem_count_sf["treeID"]), cex = 0.4, pch="+", col = 'red', lwd=1, alpha=1, add=TRUE) }
 summary(stem_count_sf)
 ```
-

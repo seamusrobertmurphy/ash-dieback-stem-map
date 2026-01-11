@@ -1,12 +1,11 @@
-Ash-Dieback Stem Detection
-================
-Vertinetik-SM
-2023-09-23
+# Ash-Dieback Stem Detection
 
-- [Classify Normalise Rasterize](#classify-normalise-rasterize)
-- [Variable Window Function](#variable-window-function)
+Vertinetik-SM 2023-09-23
 
-## Classify Normalise Rasterize
+-   [Classify Normalise Rasterize](#classify-normalise-rasterize)
+-   [Variable Window Function](#variable-window-function)
+
+## Classify Normalise Rasterize {#classify-normalise-rasterize}
 
 ![](ash-dieback-stem-map_files/figure-gfm/unnamed-chunk-1-1.png)<!-- -->
 
@@ -29,7 +28,7 @@ writeRaster(las_tile_chm, filename = "/media/seamus/USB1/Shavington/lead_htop_ra
 plot(las_tile_chm)
 ```
 
-## Variable Window Function
+## Variable Window Function {#variable-window-function}
 
 ``` r
 kernel <- matrix(1,3,3)
@@ -51,21 +50,25 @@ writeOGR(ttops_1.5mfloor_plowright_sp, "/media/seamus/USB1/Shavington", "ttops_1
 
 ![](ash-dieback-stem-map_files/figure-gfm/unnamed-chunk-4-1.png)<!-- -->
 
-    ## Reading layer `ttops_1.5mfloor_plowright_sp' from data source 
-    ##   `/media/seamus/USB1/Shavington/ttops_1.5mfloor_plowright_sp.shp' 
-    ##   using driver `ESRI Shapefile'
-    ## Simple feature collection with 4016 features and 3 fields
-    ## Geometry type: POINT
-    ## Dimension:     XY
-    ## Bounding box:  xmin: 530232.5 ymin: 5865174 xmax: 530958.5 ymax: 5865872
-    ## Projected CRS: WGS 84 / UTM zone 30N
+```         
+## Reading layer `ttops_1.5mfloor_plowright_sp' from data source 
+##   `/media/seamus/USB1/Shavington/ttops_1.5mfloor_plowright_sp.shp' 
+##   using driver `ESRI Shapefile'
+## Simple feature collection with 4016 features and 3 fields
+## Geometry type: POINT
+## Dimension:     XY
+## Bounding box:  xmin: 530232.5 ymin: 5865174 xmax: 530958.5 ymax: 5865872
+## Projected CRS: WGS 84 / UTM zone 30N
+```
 
 ![](ash-dieback-stem-map_files/figure-gfm/unnamed-chunk-5-1.png)<!-- -->
 
-    ##      treeID         height         winRadius               geometry   
-    ##  Min.   :   1   Min.   : 1.531   Min.   :0.6765   POINT        :4016  
-    ##  1st Qu.:1005   1st Qu.:16.882   1st Qu.:1.4441   epsg:32630   :   0  
-    ##  Median :2008   Median :22.177   Median :1.7088   +proj=utm ...:   0  
-    ##  Mean   :2008   Mean   :20.968   Mean   :1.6484                       
-    ##  3rd Qu.:3012   3rd Qu.:26.424   3rd Qu.:1.9212                       
-    ##  Max.   :4016   Max.   :34.566   Max.   :2.3283
+```         
+##      treeID         height         winRadius               geometry   
+##  Min.   :   1   Min.   : 1.531   Min.   :0.6765   POINT        :4016  
+##  1st Qu.:1005   1st Qu.:16.882   1st Qu.:1.4441   epsg:32630   :   0  
+##  Median :2008   Median :22.177   Median :1.7088   +proj=utm ...:   0  
+##  Mean   :2008   Mean   :20.968   Mean   :1.6484                       
+##  3rd Qu.:3012   3rd Qu.:26.424   3rd Qu.:1.9212                       
+##  Max.   :4016   Max.   :34.566   Max.   :2.3283
+```
